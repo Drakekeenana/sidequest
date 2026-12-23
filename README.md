@@ -156,3 +156,12 @@ This project is licensed under the [LGPL-3.0-or-later](LICENSE.md) license.
 ---
 
 Made with ❤️ by [Lucas Merencia](https://github.com/merencia) and [Giovani Guizzo](https://github.com/GiovaniGuizzo)
+
+
+## 🙏 Acknowledgements
+Thanks to these awesome open-source projects:
+- https://github.com/xxx/xxx
+- https://github.com/xxx/xxx
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
