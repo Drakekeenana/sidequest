@@ -178,3 +178,22 @@ Thanks to these awesome open-source projects:
 | Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
 | Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
 | Price | **Free** | $49/user/mo | $29/user/mo |
+
+
+## Testing
+
+sidequest has a comprehensive test suite. Here's how to run it:
+
+```bash
+# Unit tests only (fast, ~30s)
+./mvnw test
+
+# Integration tests (requires running DB)
+./mvnw verify -P integration
+
+# Full suite with coverage report
+./mvnw clean verify jacoco:report
+open target/site/jacoco/index.html
+```
+
+Current coverage: **82%** (target: 85%)
